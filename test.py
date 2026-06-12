@@ -9,3 +9,4 @@ df = pd.DataFrame(data)
 
 print(df)
 print("Average age:", df["Age"].mean())
+print("Oldest age:", df["Age"].max())
